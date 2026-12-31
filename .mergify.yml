@@ -3,6 +3,6 @@ merge_protections_settings:
 merge_protections:
   - name: no wip
     if:
-      - base = main
+      - base = trunk
     success_conditions:
       - -title ~= ^wip
